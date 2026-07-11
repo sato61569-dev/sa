@@ -1,4 +1,4 @@
-!doctype html>
+<!doctype html>
 <html lang="ja">
 <head>
   <meta charset="utf-8" />
@@ -129,21 +129,10 @@
     .form-group input[type="number"],
     .form-group input[type="email"],
     .form-group input[type="date"] {
-      padding: 12px 14px;
+      padding: 8px 10px;
       border: 1px solid #d7dbe6;
       border-radius: 6px;
-      font-size: 1rem;
-      min-height: 42px;
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-
-    .form-group input[type="text"]:focus,
-    .form-group input[type="number"]:focus,
-    .form-group input[type="email"]:focus,
-    .form-group input[type="date"]:focus {
-      outline: none;
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+      font-size: 0.9rem;
     }
     
     .form-group input[type="checkbox"] {
@@ -326,23 +315,21 @@
     
     .grid-cell-edit-modal input {
       width: 150px;
-      padding: 8px;
+      padding: 6px;
       border: 1px solid #d7dbe6;
       border-radius: 4px;
-      font-size: 0.9rem;
-      min-height: 34px;
+      font-size: 0.85rem;
     }
     
     .grid-cell-edit-modal button {
-      padding: 8px 12px;
+      padding: 6px 10px;
       margin-left: 4px;
       background: var(--primary);
       color: #fff;
       border: none;
       border-radius: 4px;
       cursor: pointer;
-      font-size: 0.85rem;
-      min-height: 34px;
+      font-size: 0.8rem;
     }
     
     .list-item {
@@ -400,7 +387,6 @@
       align-items: center;
       justify-content: center;
       z-index: 9999;
-      overflow-y: auto;
     }
     
     .modal.active {
@@ -414,7 +400,6 @@
       width: 90%;
       max-width: 500px;
       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
-      margin: auto;
     }
     
     .modal-title {
@@ -425,18 +410,11 @@
     
     .modal-input {
       width: 100%;
-      padding: 12px;
+      padding: 10px;
       border: 1px solid #d7dbe6;
       border-radius: 6px;
       margin-bottom: 16px;
-      font-size: 1rem;
-      min-height: 44px;
-    }
-
-    .modal-input:focus {
-      outline: none;
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+      font-size: 0.95rem;
     }
     
     .modal-buttons {
@@ -664,18 +642,11 @@
     
     .schedule-form input[type="date"] {
       width: 100%;
-      padding: 10px;
+      padding: 8px;
       border: 1px solid #d7dbe6;
       border-radius: 6px;
-      font-size: 1rem;
+      font-size: 0.9rem;
       margin-bottom: 12px;
-      min-height: 42px;
-    }
-
-    .schedule-form input[type="date"]:focus {
-      outline: none;
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
     }
     
     .drag-assign-modal {
@@ -688,7 +659,7 @@
       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
       display: flex;
       flex-direction: column;
-      margin: auto;
+      overflow: auto;
     }
     
     .drag-assign-header {
@@ -702,8 +673,7 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 16px;
-      flex: 1;
-      overflow: hidden;
+      margin-bottom: 20px;
     }
     
     .drag-assign-panel {
@@ -713,6 +683,7 @@
       border-radius: 8px;
       background: #f8f9fa;
       overflow: hidden;
+      max-height: 400px;
     }
     
     .drag-assign-panel-header {
@@ -741,8 +712,6 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      -webkit-user-drag: element;
-      touch-action: manipulation;
     }
     
     .drag-item:hover {
@@ -752,22 +721,10 @@
     
     .drag-item.dragging {
       opacity: 0.5;
-      z-index: 1000;
-    }
-    
-    .drag-item.folder-item-selectable {
-      border-left: 4px solid var(--success);
-      cursor: pointer;
-    }
-    
-    .drag-item.folder-item-selectable.selected {
-      background: #e8f4ff;
-      border-left-color: var(--primary);
     }
     
     .drag-item-content {
       flex: 1;
-      pointer-events: none;
     }
     
     .drag-item-title {
@@ -787,12 +744,11 @@
       color: var(--primary);
       font-size: 0.95rem;
       margin-left: 12px;
-      pointer-events: none;
     }
     
     .drag-drop-zone {
       flex: 1;
-      border: 3px dashed #d7dbe6;
+      border: 2px dashed #d7dbe6;
       border-radius: 6px;
       margin-top: 12px;
       padding: 20px;
@@ -801,16 +757,11 @@
       font-style: italic;
       background: #fff;
       transition: all 0.3s;
-      min-height: 100px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
     
     .drag-drop-zone.drag-over {
       background: #e8f4ff;
       border-color: var(--primary);
-      border-width: 3px;
       color: var(--primary);
     }
     
@@ -896,7 +847,6 @@
       display: flex;
       gap: 8px;
       justify-content: flex-end;
-      margin-top: 16px;
       border-top: 1px solid #e6e9ef;
       padding-top: 16px;
     }
@@ -906,7 +856,7 @@
       border: 1px solid #d7dbe6;
       border-radius: 6px;
       padding: 12px;
-      margin-top: 12px;
+      margin-bottom: 12px;
     }
     
     .ebbinghaus-title {
@@ -941,7 +891,7 @@
       color: #999;
       margin-top: 2px;
     }
-
+    
     .folder-input-modal {
       background: var(--card);
       padding: 20px;
@@ -949,28 +899,28 @@
       width: 90%;
       max-width: 400px;
       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
-      margin: auto;
     }
-
-    .folder-input-modal h3 {
+    
+    .folder-input-modal-title {
+      font-weight: 800;
       margin-bottom: 16px;
       color: #333;
+      font-size: 1.1rem;
     }
-
-    .folder-input-modal input {
+    
+    .folder-input-modal-input {
       width: 100%;
       padding: 12px;
       border: 1px solid #d7dbe6;
       border-radius: 6px;
       margin-bottom: 16px;
-      font-size: 1rem;
-      min-height: 44px;
+      font-size: 0.95rem;
     }
-
-    .folder-input-modal input:focus {
-      outline: none;
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    
+    .folder-input-modal-buttons {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
     }
     
     @media (max-width: 768px) {
@@ -1042,338 +992,749 @@
           <div class="form-group">
             <label class="checkbox-label">
               <input type="checkbox" id="tab1-use-pages" checked />
-              ページ指定
+              ページ管理
             </label>
-            <input type="text" id="tab1-pages" value="1-10" />
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px;">
+              <input type="number" id="tab1-start" min="1" value="11" placeholder="開始ページ" />
+              <input type="number" id="tab1-end" min="1" value="25" placeholder="終了ページ" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>各ページの問題数</label>
+            <input type="number" id="tab1-per-page" min="1" value="2" />
+          </div>
+          <div class="form-group">
+            <label>ページ別設定（例: 11-15:4,16:3,20:5）</label>
+            <input type="text" id="tab1-custom" placeholder="11-15:4,16:3" />
+          </div>
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="tab1-skip-enable" />
+              飛ばすページ指定
+            </label>
+            <input type="text" id="tab1-skip" placeholder="例: 41-50,56" disabled />
           </div>
         </div>
-        <div class="button-group">
-          <button class="btn btn-primary" id="tab1-add">📝 問題を追加</button>
-          <button class="btn btn-warn" id="tab1-clear-all">🗑️ 全消去</button>
-        </div>
+      </div>
+      
+      <div class="button-group">
+        <button class="btn btn-primary" id="tab1-apply">✅ 設定を反映</button>
+        <button class="btn btn-success" id="tab1-save">💾 結果を記録</button>
+        <button class="btn btn-warn" id="tab1-export">📥 エクスポート</button>
+        <button class="btn btn-danger" id="tab1-clear">🗑️ 全削除</button>
       </div>
       
       <div class="stats-row">
         <div class="stat-card">
-          <h3>正解</h3>
-          <div class="stat-value" id="tab1-correct-count">0</div>
+          <h3>全体正答率</h3>
+          <div class="stat-value" id="tab1-rate">-</div>
         </div>
         <div class="stat-card">
-          <h3>不正解</h3>
-          <div class="stat-value" id="tab1-wrong-count">0</div>
+          <h3>間違い数</h3>
+          <div class="stat-value" id="tab1-wrong">-</div>
         </div>
         <div class="stat-card">
-          <h3>正答率</h3>
-          <div class="stat-value" id="tab1-rate">0%</div>
-        </div>
-        <div class="stat-card">
-          <h3>合計</h3>
+          <h3>問題数</h3>
           <div class="stat-value" id="tab1-total">0</div>
         </div>
       </div>
       
       <div class="section">
-        <h2>📊 問題一覧</h2>
+        <h2>🎯 採点グリッド</h2>
         <div class="grid-area" id="tab1-grid"></div>
+      </div>
+      
+      <div class="section">
+        <h2>📊 成績推移</h2>
+        <canvas id="tab1-chart" height="80"></canvas>
+      </div>
+      
+      <div class="section">
+        <h2>📜 テスト履歴</h2>
+        <div class="button-group">
+          <button class="btn btn-primary" id="tab1-open-drag-assign">📤 履歴振替（ドラッグ&ドロップ）</button>
+        </div>
+        <div id="tab1-history"></div>
       </div>
     </div>
     
     <!-- TAB2 -->
     <div class="content" id="tab2">
-      <div class="section">
-        <h2>📁 フォルダ管理</h2>
-        <div class="button-group">
-          <button class="btn btn-primary" id="tab2-add-folder">➕ 新規フォルダ</button>
-        </div>
-      </div>
-      
       <div class="tab2-content-wrapper">
-        <div class="tab2-records">
-          <h3>フォルダ一覧</h3>
-          <div id="tab2-folders" class="folder-tree"></div>
+        <div>
+          <div class="section" style="margin-bottom: 0;">
+            <h2>📁 フォルダ一覧</h2>
+            <div id="tab2-folders" class="folder-tree"></div>
+            <button class="btn btn-primary" id="tab2-add-folder" style="width: 100%; margin-top: 12px;">+ 新規フォルダ</button>
+          </div>
         </div>
-        
-        <div class="record-details">
-          <h3 id="tab2-details-title">フォルダを選択してください</h3>
-          <div id="tab2-details-content"></div>
+        <div>
+          <div class="section">
+            <h2>⚙️ 設定</h2>
+            <div class="form-grid">
+              <div class="form-group">
+                <label>メールアドレス</label>
+                <input type="email" id="tab2-email" placeholder="example@gmail.com" />
+              </div>
+            </div>
+          </div>
+          
+          <div class="button-group">
+            <button class="btn btn-success" id="tab2-save">💾 設定を保存</button>
+          </div>
+          
+          <div class="tab2-records">
+            <h3>📋 格納済み記録</h3>
+            <div id="tab2-records-list"></div>
+          </div>
+          
+          <div class="record-details" style="margin-top: 20px;">
+            <h3>📊 記録詳細</h3>
+            <div id="tab2-record-detail">
+              <div class="empty-message">記録を選択してください</div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </div>
   
-  <!-- モーダル -->
-  <div class="modal" id="modal">
-    <div class="modal-box">
-      <div class="modal-title" id="modal-title"></div>
-      <input type="text" class="modal-input" id="modal-input" placeholder="入力してください" />
-      <div class="modal-buttons">
-        <button class="btn btn-warn" id="modal-cancel">キャンセル</button>
-        <button class="btn btn-primary" id="modal-confirm">確定</button>
+  <!-- フォルダ作成モーダル -->
+  <div class="modal" id="folder-input-modal">
+    <div class="folder-input-modal">
+      <div class="folder-input-modal-title">📁 新規フォルダ作成</div>
+      <input type="text" class="folder-input-modal-input" id="folder-name-input" placeholder="フォルダ名を入力..." />
+      <div class="folder-input-modal-buttons">
+        <button class="btn btn-warn" id="folder-input-cancel">キャンセル</button>
+        <button class="btn btn-success" id="folder-input-confirm">✅ 作成</button>
       </div>
     </div>
   </div>
-
+  
+  <!-- ドラッグ振替モーダル -->
   <div class="modal" id="drag-assign-modal">
     <div class="drag-assign-modal">
-      <div class="drag-assign-header">🔄 記録を振替先フォルダに移動</div>
+      <div class="drag-assign-header">📤 履歴振替（ドラッグ&ドロップ）</div>
       
       <div class="drag-assign-container">
+        <!-- 左パネル：振替前 -->
         <div class="drag-assign-panel">
-          <div class="drag-assign-panel-header">📋 振替対象の記録</div>
+          <div class="drag-assign-panel-header">📋 振替前の記録</div>
           <div class="drag-assign-list" id="drag-source-list"></div>
         </div>
         
-        <div style="display: flex; flex-direction: column;">
-          <div class="drag-assign-panel">
-            <div class="drag-assign-panel-header">📁 振替先フォルダ</div>
-            <div class="drag-assign-list" id="drag-target-list"></div>
-          </div>
-          
-          <div class="drag-drop-zone" id="drag-drop-zone">
-            ここにドラッグ&ドロップして確定
-          </div>
+        <!-- 右パネル：振替先 -->
+        <div class="drag-assign-panel">
+          <div class="drag-assign-panel-header">📁 振替先フォルダ</div>
+          <div class="drag-assign-list" id="drag-target-list"></div>
         </div>
       </div>
       
+      <!-- スケジュール設定 -->
+      <div class="ebbinghaus-panel">
+        <div class="ebbinghaus-title">🔄 忘却曲線スケジュール（メール送信予定日）</div>
+        <div class="ebbinghaus-dates" id="ebbinghaus-schedule"></div>
+      </div>
+      
+      <div style="padding: 12px; background: #fff3cd; border-radius: 6px; font-size: 0.85rem; color: #856404; margin-bottom: 16px;">
+        💡 同じ日付の記録は1つのメールにまとめて送信されます
+      </div>
+      
+      <!-- フッター -->
       <div class="drag-assign-footer">
-        <button class="btn btn-warn" id="drag-cancel">キャンセル</button>
-        <button class="btn btn-success" id="drag-confirm">✓ 振替実行</button>
+        <button class="btn btn-warn" id="drag-assign-cancel">キャンセル</button>
+        <button class="btn btn-success" id="drag-assign-confirm">✅ 振替確定</button>
       </div>
     </div>
   </div>
 
   <script>
-    // ===== グローバル状態 =====
-    const state = {
-      tab1: {
-        items: [],
-        folders: {},
-      },
-      tab2: {
-        folders: [],
-        selectedFolder: null,
-      },
-    };
-
-    // ===== 初期化 =====
-    function init() {
-      loadFromStorage();
-      renderTab1();
-      renderTab2();
-      attachEventListeners();
-    }
-
-    // ===== イベントリスナー登録 =====
-    function attachEventListeners() {
-      // タブボタン
-      document.querySelectorAll('.tab-button').forEach((btn) => {
-        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
-      });
-
-      // TAB1
-      document.getElementById('tab1-add').addEventListener('click', () => {
-        openModal('問題を追加', '', (value) => {
-          state.tab1.items.push({ num: value, correct: false, page: '' });
-          renderTab1();
-          saveToStorage();
-        });
-      });
-
-      document.getElementById('tab1-clear-all').addEventListener('click', () => {
-        if (confirm('全ての問題を削除しますか？')) {
-          state.tab1.items = [];
-          renderTab1();
-          saveToStorage();
-        }
-      });
-
-      // TAB2
-      document.getElementById('tab2-add-folder').addEventListener('click', () => {
-        openModal('フォルダ名を入力', '', (value) => {
-          state.tab2.folders.push({ name: value, items: [] });
-          renderTab2();
-          saveToStorage();
-        });
-      });
-
-      // モーダル
-      document.getElementById('modal-cancel').addEventListener('click', closeModal);
-      document.getElementById('modal-confirm').addEventListener('click', () => {
-        const value = document.getElementById('modal-input').value.trim();
-        if (value && modalCallback) {
-          modalCallback(value);
-          closeModal();
-        }
-      });
-
-      document.getElementById('drag-cancel').addEventListener('click', closeDragModal);
-      document.getElementById('drag-confirm').addEventListener('click', () => {
-        if (draggedItem && targetFolder) {
-          moveItem(draggedItem, targetFolder);
-          closeDragModal();
-        }
-      });
-    }
-
-    // ===== モーダル機能 =====
-    let modalCallback = null;
-    let draggedItem = null;
-    let targetFolder = null;
-
-    function openModal(title, defaultValue, callback) {
-      document.getElementById('modal-title').textContent = title;
-      const input = document.getElementById('modal-input');
-      input.value = defaultValue;
-      input.focus();
-      document.getElementById('modal').classList.add('active');
-      modalCallback = callback;
-    }
-
-    function closeModal() {
-      document.getElementById('modal').classList.remove('active');
-      modalCallback = null;
-    }
-
-    function openDragModal() {
-      document.getElementById('drag-assign-modal').classList.add('active');
-    }
-
-    function closeDragModal() {
-      document.getElementById('drag-assign-modal').classList.remove('active');
-      draggedItem = null;
-      targetFolder = null;
-    }
-
-    // ===== ドラッグ&ドロップ =====
-    function setupDragDrop() {
-      const zone = document.getElementById('drag-drop-zone');
+    // ======================== データ管理 ========================
+    class DataManager {
+      constructor() {
+        this.records = JSON.parse(localStorage.getItem('correctAnswerRecords')) || [];
+        this.folders = JSON.parse(localStorage.getItem('folders')) || [];
+        this.email = localStorage.getItem('email') || '';
+        this.gridNames = JSON.parse(localStorage.getItem('gridNames')) || {};
+      }
       
-      zone.addEventListener('dragover', (e) => {
-        e.preventDefault();
-        zone.classList.add('drag-over');
-      });
-
-      zone.addEventListener('dragleave', () => {
-        zone.classList.remove('drag-over');
-      });
-
-      zone.addEventListener('drop', (e) => {
-        e.preventDefault();
-        zone.classList.remove('drag-over');
-        const folderName = e.dataTransfer.getData('text/plain');
-        targetFolder = state.tab2.folders.find((f) => f.name === folderName);
-      });
-    }
-
-    // ===== ストレージ =====
-    function saveToStorage() {
-      localStorage.setItem('checkerState', JSON.stringify(state));
-    }
-
-    function loadFromStorage() {
-      const saved = localStorage.getItem('checkerState');
-      if (saved) {
-        Object.assign(state, JSON.parse(saved));
+      saveRecords() {
+        localStorage.setItem('correctAnswerRecords', JSON.stringify(this.records));
+      }
+      
+      saveFolders() {
+        localStorage.setItem('folders', JSON.stringify(this.folders));
+      }
+      
+      saveEmail() {
+        localStorage.setItem('email', this.email);
+      }
+      
+      saveGridNames() {
+        localStorage.setItem('gridNames', JSON.stringify(this.gridNames));
+      }
+      
+      addRecord(record) {
+        this.records.push({
+          ...record,
+          id: Date.now(),
+          createdAt: new Date().toISOString(),
+          scheduledDates: this.generateEbbinghausSchedule(new Date())
+        });
+        this.saveRecords();
+      }
+      
+      generateEbbinghausSchedule(baseDate) {
+        const intervals = [1, 7, 16, 35, 62];
+        return intervals.map(days => {
+          const date = new Date(baseDate);
+          date.setDate(date.getDate() + days);
+          return date.toISOString().split('T')[0];
+        });
+      }
+      
+      addFolder(name) {
+        this.folders.push({
+          id: Date.now(),
+          name: name,
+          records: []
+        });
+        this.saveFolders();
+      }
+      
+      moveRecordToFolder(recordId, folderId) {
+        const record = this.records.find(r => r.id === recordId);
+        if (record && folderId) {
+          const folder = this.folders.find(f => f.id === folderId);
+          if (folder && !folder.records.includes(recordId)) {
+            folder.records.push(recordId);
+            this.saveFolders();
+            return true;
+          }
+        }
+        return false;
       }
     }
-
-    // ===== タブ切り替え =====
-    function switchTab(tabName) {
-      document.querySelectorAll('.tab-button').forEach((btn) => {
-        btn.classList.toggle('active', btn.dataset.tab === tabName);
-      });
-      document.querySelectorAll('.content').forEach((content) => {
-        content.classList.toggle('active', content.id === tabName);
-      });
-    }
-
-    // ===== TAB1 レンダリング =====
-    function renderTab1() {
-      const grid = document.getElementById('tab1-grid');
-      grid.innerHTML = '';
-
-      state.tab1.items.forEach((item, index) => {
-        const cell = document.createElement('div');
-        cell.className = `grid-cell ${item.correct ? 'correct' : 'wrong'}`;
-        cell.innerHTML = `
-          <div class="num">${item.num}</div>
-          ${item.page ? `<div class="page">P${item.page}</div>` : ''}
-          <button class="grid-cell-toggle">✎</button>
-        `;
-
-        cell.addEventListener('click', (e) => {
-          if (e.target.classList.contains('grid-cell-toggle')) {
-            openModal('編集', item.num, (value) => {
-              item.num = value;
-              renderTab1();
-              saveToStorage();
+    
+    // ======================== グローバルインスタンス ========================
+    const dm = new DataManager();
+    let currentChart = null;
+    let draggedItem = null;
+    
+    // ======================== UI更新関数 ========================
+    function updateTab1Grid() {
+      const usePages = document.getElementById('tab1-use-pages').checked;
+      const useCount = document.getElementById('tab1-use-count').checked;
+      const gridArea = document.getElementById('tab1-grid');
+      gridArea.innerHTML = '';
+      
+      let totalItems = 0;
+      let correctCount = 0;
+      let wrongCount = 0;
+      
+      if (usePages) {
+        const start = parseInt(document.getElementById('tab1-start').value) || 1;
+        const end = parseInt(document.getElementById('tab1-end').value) || 10;
+        const perPage = parseInt(document.getElementById('tab1-per-page').value) || 2;
+        const customStr = document.getElementById('tab1-custom').value;
+        const skipStr = document.getElementById('tab1-skip').value;
+        const skipPages = parseSkipPages(skipStr);
+        
+        const customConfig = parseCustomConfig(customStr);
+        
+        for (let page = start; page <= end; page++) {
+          if (skipPages.includes(page)) continue;
+          
+          let questionsPerPage = customConfig[page] || perPage;
+          
+          for (let q = 1; q <= questionsPerPage; q++) {
+            const cellId = `q-${page}-${q}`;
+            const cell = document.createElement('div');
+            cell.className = 'grid-cell';
+            cell.id = cellId;
+            
+            const nameData = dm.gridNames[cellId] || '';
+            
+            cell.innerHTML = `
+              <div class="num">${totalItems + 1}</div>
+              <div class="page">P${page}</div>
+              ${nameData ? `<div class="grid-cell-name">${nameData}</div>` : ''}
+              <button class="grid-cell-toggle">✎</button>
+            `;
+            
+            cell.addEventListener('click', (e) => {
+              if (e.target.classList.contains('grid-cell-toggle')) {
+                showGridCellEditModal(cellId, cell);
+              } else {
+                cell.classList.toggle('correct');
+                cell.classList.remove('wrong');
+                updateStats();
+              }
             });
-          } else {
-            item.correct = !item.correct;
-            renderTab1();
-            saveToStorage();
+            
+            cell.addEventListener('contextmenu', (e) => {
+              e.preventDefault();
+              cell.classList.toggle('wrong');
+              cell.classList.remove('correct');
+              updateStats();
+            });
+            
+            gridArea.appendChild(cell);
+            totalItems++;
           }
-        });
-
-        grid.appendChild(cell);
-      });
-
+        }
+      } else if (useCount) {
+        const count = parseInt(document.getElementById('tab1-count').value) || 10;
+        for (let i = 1; i <= count; i++) {
+          const cellId = `q-${i}`;
+          const cell = document.createElement('div');
+          cell.className = 'grid-cell';
+          cell.id = cellId;
+          
+          const nameData = dm.gridNames[cellId] || '';
+          
+          cell.innerHTML = `
+            <div class="num">${i}</div>
+            ${nameData ? `<div class="grid-cell-name">${nameData}</div>` : ''}
+            <button class="grid-cell-toggle">✎</button>
+          `;
+          
+          cell.addEventListener('click', (e) => {
+            if (e.target.classList.contains('grid-cell-toggle')) {
+              showGridCellEditModal(cellId, cell);
+            } else {
+              cell.classList.toggle('correct');
+              cell.classList.remove('wrong');
+              updateStats();
+            }
+          });
+          
+          cell.addEventListener('contextmenu', (e) => {
+            e.preventDefault();
+            cell.classList.toggle('wrong');
+            cell.classList.remove('correct');
+            updateStats();
+          });
+          
+          gridArea.appendChild(cell);
+        }
+        totalItems = count;
+      }
+      
+      document.getElementById('tab1-total').textContent = totalItems;
       updateStats();
     }
-
-    function updateStats() {
-      const correct = state.tab1.items.filter((i) => i.correct).length;
-      const wrong = state.tab1.items.length - correct;
-      const rate = state.tab1.items.length ? Math.round((correct / state.tab1.items.length) * 100) : 0;
-
-      document.getElementById('tab1-correct-count').textContent = correct;
-      document.getElementById('tab1-wrong-count').textContent = wrong;
-      document.getElementById('tab1-rate').textContent = rate + '%';
-      document.getElementById('tab1-total').textContent = state.tab1.items.length;
+    
+    function showGridCellEditModal(cellId, cell) {
+      const modal = document.createElement('div');
+      modal.className = 'grid-cell-edit-modal';
+      modal.innerHTML = `
+        <input type="text" placeholder="問題名を入力..." value="${dm.gridNames[cellId] || ''}" />
+        <button>保存</button>
+      `;
+      
+      const input = modal.querySelector('input');
+      const btn = modal.querySelector('button');
+      
+      btn.addEventListener('click', () => {
+        dm.gridNames[cellId] = input.value;
+        dm.saveGridNames();
+        modal.remove();
+        updateTab1Grid();
+      });
+      
+      input.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') btn.click();
+      });
+      
+      cell.appendChild(modal);
+      input.focus();
     }
-
-    // ===== TAB2 レンダリング =====
-    function renderTab2() {
+    
+    function parseCustomConfig(str) {
+      const config = {};
+      if (!str) return config;
+      
+      const parts = str.split(',');
+      parts.forEach(part => {
+        part = part.trim();
+        if (part.includes(':')) {
+          const [range, count] = part.split(':');
+          const c = parseInt(count);
+          if (range.includes('-')) {
+            const [start, end] = range.split('-').map(Number);
+            for (let i = start; i <= end; i++) {
+              config[i] = c;
+            }
+          } else {
+            config[parseInt(range)] = c;
+          }
+        }
+      });
+      return config;
+    }
+    
+    function parseSkipPages(str) {
+      const skip = [];
+      if (!str) return skip;
+      
+      const parts = str.split(',');
+      parts.forEach(part => {
+        part = part.trim();
+        if (part.includes('-')) {
+          const [start, end] = part.split('-').map(Number);
+          for (let i = start; i <= end; i++) {
+            skip.push(i);
+          }
+        } else {
+          skip.push(parseInt(part));
+        }
+      });
+      return skip;
+    }
+    
+    function updateStats() {
+      const cells = document.querySelectorAll('#tab1-grid .grid-cell');
+      let correct = 0;
+      let wrong = 0;
+      
+      cells.forEach(cell => {
+        if (cell.classList.contains('correct')) correct++;
+        if (cell.classList.contains('wrong')) wrong++;
+      });
+      
+      const total = cells.length;
+      const rate = total > 0 ? ((correct / total) * 100).toFixed(1) : '-';
+      
+      document.getElementById('tab1-rate').textContent = total > 0 ? rate + '%' : '-';
+      document.getElementById('tab1-wrong').textContent = wrong;
+    }
+    
+    // ======================== イベントリスナー ========================
+    document.getElementById('tab1-use-pages').addEventListener('change', (e) => {
+      document.getElementById('tab1-start').disabled = !e.target.checked;
+      document.getElementById('tab1-end').disabled = !e.target.checked;
+      document.getElementById('tab1-custom').disabled = !e.target.checked;
+      document.getElementById('tab1-skip-enable').disabled = !e.target.checked;
+    });
+    
+    document.getElementById('tab1-skip-enable').addEventListener('change', (e) => {
+      document.getElementById('tab1-skip').disabled = !e.target.checked;
+    });
+    
+    document.getElementById('tab1-use-count').addEventListener('change', (e) => {
+      document.getElementById('tab1-count').disabled = !e.target.checked;
+    });
+    
+    document.getElementById('tab1-apply').addEventListener('click', updateTab1Grid);
+    
+    document.getElementById('tab1-save').addEventListener('click', () => {
+      const cells = document.querySelectorAll('#tab1-grid .grid-cell');
+      let correct = 0;
+      cells.forEach(cell => {
+        if (cell.classList.contains('correct')) correct++;
+      });
+      
+      const record = {
+        title: document.getElementById('tab1-title').value,
+        totalQuestions: cells.length,
+        correctCount: correct,
+        rate: cells.length > 0 ? ((correct / cells.length) * 100).toFixed(1) : 0,
+        timestamp: new Date().toLocaleString('ja-JP')
+      };
+      
+      dm.addRecord(record);
+      alert('✅ 記録を保存しました');
+      updateHistoryView();
+    });
+    
+    document.getElementById('tab1-open-drag-assign').addEventListener('click', openDragAssignModal);
+    
+    document.getElementById('tab1-export').addEventListener('click', () => {
+      const data = {
+        records: dm.records,
+        folders: dm.folders,
+        email: dm.email,
+        gridNames: dm.gridNames
+      };
+      const json = JSON.stringify(data, null, 2);
+      const blob = new Blob([json], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `correct-answer-checker-${new Date().getTime()}.json`;
+      a.click();
+    });
+    
+    document.getElementById('tab1-clear').addEventListener('click', () => {
+      if (confirm('⚠️ 全データを削除してもよろしいですか？')) {
+        dm.records = [];
+        dm.folders = [];
+        dm.gridNames = {};
+        dm.saveRecords();
+        dm.saveFolders();
+        dm.saveGridNames();
+        updateTab1Grid();
+        updateHistoryView();
+        alert('🗑️ 全データを削除しました');
+      }
+    });
+    
+    // ======================== フォルダ作成モーダル ========================
+    function openFolderInputModal() {
+      document.getElementById('folder-input-modal').classList.add('active');
+      document.getElementById('folder-name-input').value = '';
+      document.getElementById('folder-name-input').focus();
+    }
+    
+    document.getElementById('tab2-add-folder').addEventListener('click', openFolderInputModal);
+    
+    document.getElementById('folder-input-confirm').addEventListener('click', () => {
+      const name = document.getElementById('folder-name-input').value.trim();
+      if (name) {
+        dm.addFolder(name);
+        updateFolderView();
+        document.getElementById('folder-input-modal').classList.remove('active');
+      }
+    });
+    
+    document.getElementById('folder-input-cancel').addEventListener('click', () => {
+      document.getElementById('folder-input-modal').classList.remove('active');
+    });
+    
+    document.getElementById('folder-name-input').addEventListener('keypress', (e) => {
+      if (e.key === 'Enter') {
+        document.getElementById('folder-input-confirm').click();
+      }
+    });
+    
+    // ======================== TAB2 フォルダ管理 ========================
+    function updateFolderView() {
       const folderTree = document.getElementById('tab2-folders');
       folderTree.innerHTML = '';
-
-      state.tab2.folders.forEach((folder, index) => {
-        const folderDiv = document.createElement('div');
-        folderDiv.className = `record-item ${state.tab2.selectedFolder === index ? 'selected' : ''}`;
-        folderDiv.innerHTML = `
-          <div class="record-title">${folder.name}</div>
-          <div class="record-meta">${folder.items.length} 件</div>
-        `;
-
-        folderDiv.addEventListener('click', () => {
-          state.tab2.selectedFolder = index;
-          renderTab2();
-          renderFolderDetails(folder);
+      
+      if (dm.folders.length === 0) {
+        folderTree.innerHTML = '<div class="empty-message">フォルダがありません<br>下のボタンから新規作成</div>';
+      } else {
+        dm.folders.forEach(folder => {
+          const folderItem = document.createElement('div');
+          folderItem.className = 'folder-item';
+          
+          const header = document.createElement('div');
+          header.className = 'folder-header';
+          header.innerHTML = `<span class="folder-toggle">▼</span> 📁 ${folder.name}`;
+          
+          const childrenDiv = document.createElement('div');
+          childrenDiv.className = 'folder-children open';
+          
+          folder.records.forEach(recordId => {
+            const record = dm.records.find(r => r.id === recordId);
+            if (record) {
+              const childItem = document.createElement('div');
+              childItem.className = 'child-item';
+              childItem.textContent = `📄 ${record.title} (${record.rate}%)`;
+              childrenDiv.appendChild(childItem);
+            }
+          });
+          
+          const actions = document.createElement('div');
+          actions.className = 'folder-actions';
+          actions.innerHTML = `
+            <button class="btn btn-small btn-danger">削除</button>
+          `;
+          
+          actions.querySelector('.btn-danger').addEventListener('click', () => {
+            dm.folders = dm.folders.filter(f => f.id !== folder.id);
+            dm.saveFolders();
+            updateFolderView();
+          });
+          
+          folderItem.appendChild(header);
+          folderItem.appendChild(childrenDiv);
+          folderItem.appendChild(actions);
+          
+          header.addEventListener('click', () => {
+            childrenDiv.classList.toggle('open');
+            header.querySelector('.folder-toggle').textContent = childrenDiv.classList.contains('open') ? '▼' : '▶';
+          });
+          
+          folderTree.appendChild(folderItem);
         });
-
-        folderTree.appendChild(folderDiv);
+      }
+    }
+    
+    document.getElementById('tab2-save').addEventListener('click', () => {
+      dm.email = document.getElementById('tab2-email').value;
+      dm.saveEmail();
+      alert('✅ 設定を保存しました');
+    });
+    
+    function updateHistoryView() {
+      const historyDiv = document.getElementById('tab1-history');
+      historyDiv.innerHTML = '';
+      
+      if (dm.records.length === 0) {
+        historyDiv.innerHTML = '<div class="empty-message">記録がありません</div>';
+        return;
+      }
+      
+      dm.records.forEach(record => {
+        const item = document.createElement('div');
+        item.className = 'list-item';
+        item.innerHTML = `
+          <div class="list-item-content">
+            <strong>${record.title}</strong>
+            <div style="font-size: 0.85rem; color: #999;">${record.timestamp}</div>
+            <div style="font-size: 0.9rem; color: var(--primary); font-weight: 700;">
+              ${record.correctCount} / ${record.totalQuestions} (${record.rate}%)
+            </div>
+          </div>
+        `;
+        historyDiv.appendChild(item);
       });
-
-      setupDragDrop();
     }
-
-    function renderFolderDetails(folder) {
-      const title = document.getElementById('tab2-details-title');
-      const content = document.getElementById('tab2-details-content');
-
-      title.textContent = `📁 ${folder.name}`;
-      content.innerHTML = `<p class="empty-message">記録管理機能</p>`;
+    
+    // ======================== 履歴振替モーダル ========================
+    function openDragAssignModal() {
+      const modal = document.getElementById('drag-assign-modal');
+      const sourceList = document.getElementById('drag-source-list');
+      const targetList = document.getElementById('drag-target-list');
+      
+      sourceList.innerHTML = '';
+      targetList.innerHTML = '';
+      
+      if (dm.records.length === 0) {
+        sourceList.innerHTML = '<div class="empty-message">記録がありません</div>';
+      } else {
+        dm.records.forEach(record => {
+          const item = document.createElement('div');
+          item.className = 'drag-item';
+          item.draggable = true;
+          item.dataset.recordId = record.id;
+          item.innerHTML = `
+            <div class="drag-item-content">
+              <div class="drag-item-title">${record.title}</div>
+              <div class="drag-item-meta">${record.timestamp}</div>
+            </div>
+            <div class="drag-item-rate">${record.rate}%</div>
+          `;
+          
+          item.addEventListener('dragstart', (e) => {
+            draggedItem = record;
+            item.classList.add('dragging');
+            e.dataTransfer.effectAllowed = 'move';
+          });
+          
+          item.addEventListener('dragend', () => {
+            item.classList.remove('dragging');
+          });
+          
+          sourceList.appendChild(item);
+        });
+      }
+      
+      if (dm.folders.length === 0) {
+        targetList.innerHTML = '<div class="empty-message">フォルダがありません</div>';
+      } else {
+        dm.folders.forEach(folder => {
+          const item = document.createElement('div');
+          item.className = 'drag-item';
+          item.dataset.folderId = folder.id;
+          item.style.cursor = 'default';
+          item.innerHTML = `
+            <div class="drag-item-content">
+              <div class="drag-item-title">📁 ${folder.name}</div>
+              <div class="drag-item-meta">記録数: ${folder.records.length}</div>
+            </div>
+          `;
+          
+          item.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            item.style.background = '#e8f4ff';
+          });
+          
+          item.addEventListener('dragleave', () => {
+            item.style.background = '#fff';
+          });
+          
+          item.addEventListener('drop', (e) => {
+            e.preventDefault();
+            item.style.background = '#fff';
+            if (draggedItem) {
+              dm.moveRecordToFolder(draggedItem.id, parseInt(folder.id));
+              updateFolderView();
+              alert(`✅ "${draggedItem.title}" を "${folder.name}" に振替しました`);
+              draggedItem = null;
+            }
+          });
+          
+          targetList.appendChild(item);
+        });
+      }
+      
+      // Ebbinghaus スケジュール表示
+      const scheduleDiv = document.getElementById('ebbinghaus-schedule');
+      scheduleDiv.innerHTML = '';
+      const intervals = [
+        { days: 1, label: '1日後' },
+        { days: 7, label: '7日後' },
+        { days: 16, label: '16日後' },
+        { days: 35, label: '35日後' },
+        { days: 62, label: '62日後' }
+      ];
+      
+      intervals.forEach(interval => {
+        const date = new Date();
+        date.setDate(date.getDate() + interval.days);
+        const dateStr = date.toISOString().split('T')[0];
+        
+        const item = document.createElement('div');
+        item.className = 'ebbinghaus-date-item';
+        item.innerHTML = `
+          <div class="ebbinghaus-date-day">${interval.label}</div>
+          <div class="ebbinghaus-date-value">${dateStr}</div>
+        `;
+        scheduleDiv.appendChild(item);
+      });
+      
+      modal.classList.add('active');
     }
-
-    function moveItem(item, folder) {
-      if (!folder.items) folder.items = [];
-      folder.items.push(item);
-      renderTab2();
-      saveToStorage();
-    }
-
-    // ===== 初期化実行 =====
-    init();
+    
+    document.getElementById('drag-assign-cancel').addEventListener('click', () => {
+      document.getElementById('drag-assign-modal').classList.remove('active');
+      draggedItem = null;
+    });
+    
+    document.getElementById('drag-assign-confirm').addEventListener('click', () => {
+      if (draggedItem) {
+        alert('✅ 振替が確定されました');
+        document.getElementById('drag-assign-modal').classList.remove('active');
+        draggedItem = null;
+      } else {
+        alert('⚠️ 記録を選択してください');
+      }
+    });
+    
+    // ======================== タブ切り替え ========================
+    document.querySelectorAll('.tab-button').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        document.querySelectorAll('.tab-button').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
+        
+        e.target.classList.add('active');
+        const tabId = e.target.dataset.tab;
+        document.getElementById(tabId).classList.add('active');
+        
+        if (tabId === 'tab2') {
+          updateFolderView();
+        }
+      });
+    });
+    
+    // ======================== 初期化 ========================
+    updateTab1Grid();
+    updateHistoryView();
+    updateFolderView();
   </script>
 </body>
 </html>
